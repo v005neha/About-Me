@@ -148,7 +148,7 @@ I'm a 📊Data Analyst with a passion for turning raw data into actionable insig
 
 ### GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=v005neha&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Neha's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nverma005&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Neha's GitHub Stats" />
 </p>
 
 ---
